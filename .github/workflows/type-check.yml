@@ -13,9 +13,9 @@ jobs:
       fail-fast: false
       matrix:
         ts_version:
-          # The official ESLint types are not compatible with TS 3.9
+          # The official ESLint types are not compatible with TS 3.9 or 4.0
           # - 3.9
-          - '4.0'
+          # - '4.0'
           - 4.1
           - 4.2
           - 4.3
